@@ -66,7 +66,7 @@ def tournament_scores(matches=match_num):
         for j in range(i, len(names)):
             a, b = names[i], names[j]
             for k in range(matches):
-                score1, score2 = play_match(models[a], models[b])
+                score1, score2 = match(models[a], models[b])
                 points[a] += score1
                 points[b] += score2
                 rounds_played[a] += rounds
@@ -76,3 +76,4 @@ def tournament_scores(matches=match_num):
         print(name, "|", round(avg / 5 *100), "%")
 
 tournament_scores()
+# tournament_wins() # this would be for calculating win percentage, which always_defect always wins
