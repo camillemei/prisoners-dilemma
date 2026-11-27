@@ -45,7 +45,7 @@ def tournament_wins(matches=match_num):
     names = list(models)
     wins = {name: 0 for name in names}
     for i in range(len(names)):
-        for j in range(i+1, len(names)):
+        for j in range(i, len(names)):
             a, b = names[i], names[j]
             for k in range(matches):
                 score1, score2 = match(models[a], models[b])
