@@ -4,7 +4,7 @@ match_num = 10
 rounds = 100
 points = {("c", "c"): (3,3), ("c", "d"): (0,5), ("d", "c"): (5,0), ("d", "d"): (0,0)}
 
-# basic strategies
+# Basic strategy models
 def tit_for_tat(m, y):
     return y[-1] if y else "c"
 
@@ -25,7 +25,7 @@ models = {
 }
 
 
-# running the game
+# Game mechanics
 def match(model1, model2, repeat=rounds):
     hist1 = []
     hist2 = []
@@ -40,6 +40,7 @@ def match(model1, model2, repeat=rounds):
         hist2.append(move2)
     return score1, score2
 
+#Calculates win percentages for every model
 def tournament_wins(matches=match_num):
     names = list(models)
     wins = {name: 0 for name in names}
@@ -57,6 +58,7 @@ def tournament_wins(matches=match_num):
         win_per = wins[name] / matches_played * 100
         print(name, "|", round(win_per), "%")
 
+# Calculates average scores and score percentages
 def tournament_scores(matches=match_num):
     names = list(models)
     points = {name: 0 for name in names}
@@ -76,4 +78,4 @@ def tournament_scores(matches=match_num):
         print(name, "|", round(avg / 5 *100), "%")
 
 tournament_scores()
-# tournament_wins() # this would be for calculating win percentage, which always_defect always wins
+# tournament_wins()
