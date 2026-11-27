@@ -2,7 +2,7 @@
 This is an early Python draft for a coding workshop about simulating parts of the Prisoner's Dilemma.
 ### Current Features
 - Four basic strategy models: Always Cooperate, Always Defect, Tit for Tat, and Random Jester
-- A game simulation for every model to play against each other
+- A game simulation where every model plays against each other and bases their decisions on previous moves
 - Functions to calculate winning percentage and score percentage of each model
 ### Notes
 This is a very early draft and is still being developed. A one-pager of this project is also being developed, and once I've organized it in an easier-to-read way, I will post the link here as well.
